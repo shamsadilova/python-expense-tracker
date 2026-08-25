@@ -1,0 +1,2 @@
+# The application itself only uses the standard library.
+pytest==9.1.1
